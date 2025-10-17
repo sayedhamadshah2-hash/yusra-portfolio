@@ -1,0 +1,152 @@
+/* -------- Base Styles -------- */
+body {
+  background-color: #1a1423;
+  color: #f5e8f0;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+.text-muted {
+  color: #c4b2c7 !important;
+}
+
+/* -------- Navbar -------- */
+.navbar {
+  background-color: #241631;
+}
+
+.navbar-brand {
+  color: #e2b7c6 !important;
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  color: #d8bfd8 !important;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: #e2b7c6 !important;
+}
+
+/* -------- Hero Section -------- */
+.hero {
+  background: linear-gradient(to bottom right, #241631, #1a1423);
+  color: #fce4ec;
+  min-height: 90vh;
+  padding: 100px 0;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #f8d7e3;
+}
+
+.hero p {
+  color: #e5c4cf;
+  font-size: 1.2rem;
+  margin-top: 15px;
+}
+
+/* -------- Buttons -------- */
+.btn-custom {
+  background-color: #e2b7c6;
+  color: #241631;
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: 0.3s ease;
+  border: none;
+}
+
+.btn-custom:hover {
+  background-color: #d39bb3;
+  transform: translateY(-3px);
+}
+
+.btn-custom-outline {
+  border: 2px solid #e2b7c6;
+  color: #e2b7c6;
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: 0.3s ease;
+}
+
+.btn-custom-outline:hover {
+  background-color: #e2b7c6;
+  color: #241631;
+}
+
+/* -------- Sections -------- */
+.content-section {
+  background-color: #201527;
+}
+
+.section-title {
+  color: #f6d9e0;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+/* -------- Cards -------- */
+.skill-card, .project-card, .sport-card {
+  background-color: #2a1b35;
+  color: #f5e8f0;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.skill-card:hover, .project-card:hover, .sport-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(255, 192, 203, 0.15);
+}
+
+/* -------- Contact -------- */
+.contact-section input, .contact-section textarea {
+  background-color: #2a1b35;
+  border: 1px solid #b07fa2;
+  color: #ffffff;
+
+}
+.form div input form-control{
+  color: black;
+}
+
+.contact-section input:focus, .contact-section textarea:focus {
+  border-color: #e2b7c6;
+  box-shadow: 0 0 5px rgba(226,183,198,0.5);
+  outline: none;
+  color: white;
+}
+
+/* -------- Footer -------- */
+footer {
+  background-color: #241631;
+  color: #d4b3c2;
+}
+
+/* Contact Form Styling */
+.contact-form .form-control {
+  background-color: #1c1b1f;      /* dark feminine base */
+  border: 1px solid #c7a4a9;      /* soft rose border */
+  color: #f8f5f6;                 /* light text */
+  border-radius: 10px;
+  padding: 12px 15px;
+  transition: all 0.3s ease;
+}
+
+.contact-form .form-control::placeholder {
+  color: #cbbec1;                 /* soft muted placeholder */
+  opacity: 0.8;
+}
+
+.contact-form .form-control:focus {
+  background-color: #252429;
+  border-color: #e1b6bb;          /* gentle glow focus */
+  color: #fff;
+  box-shadow: 0 0 8px rgba(225, 182, 187, 0.5);
+}
+
+.contact-form button {
+  margin-top: 10px;
+}
